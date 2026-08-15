@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Interactive Cat Room</title>
+    <meta name="description" content="A lifelike 3D interactive cat room simulation with autonomous AI roaming and manual navigation." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/ui/styles/main.css" />
+    <link rel="stylesheet" href="/src/ui/styles/overlay.css" />
+    <link rel="stylesheet" href="/src/ui/styles/modal.css" />
+  </head>
+  <body>
+    <div id="app">
+      <!-- 3D Canvas Mount Point -->
+      <div id="canvas-container" aria-hidden="true"></div>
+
+      <!-- ARIA Live Region for Screen Readers -->
+      <div id="a11y-announcements" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- 2D UI Overlay Mount Point -->
+      <div id="ui-overlay"></div>
+
+      <!-- Modal Dialog Mount Point -->
+      <div id="modal-container"></div>
+
+      <!-- Loading and Error Mount Point -->
+      <div id="status-container"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
